@@ -1,0 +1,8 @@
+# SICORP Server Configuration & Redirects
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteBase /
+    
+    # 301 Redirect orphan about.html to nosotros.html
+    RewriteRule ^about\.html$ /nosotros.html [R=301,L]
+</IfModule>

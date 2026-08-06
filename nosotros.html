@@ -28,8 +28,42 @@
     <!-- Customized Bootstrap Stylesheet -->
     <link href="css/bootstrap.min.css" rel="stylesheet">
 
-    <!-- Template Stylesheet -->
-    <link href="css/style.css" rel="stylesheet">
+    <!-- Structured Data / JSON-LD Schema -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": ["Organization", "LocalBusiness"],
+      "name": "SICORP",
+      "legalName": "SICORP SRL",
+      "url": "https://sicorpsrl.com.ar/nosotros.html",
+      "logo": "https://sicorpsrl.com.ar/img/logosicorpsinfondo.png",
+      "description": "Conoce la visión, trayectoria, el Método SICORP de transformación organizacional y a nuestros fundadores.",
+      "telephone": "+5493364027967",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "San Nicolás de los Arroyos",
+        "addressRegion": "Buenos Aires",
+        "addressCountry": "AR"
+      },
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday"
+        ],
+        "opens": "09:00",
+        "closes": "15:00"
+      },
+      "sameAs": [
+        "https://www.linkedin.com/in/leandro-moisello-2391b34a",
+        "https://www.instagram.com/sicorp.srl/",
+        "https://wa.me/5493364027967"
+      ]
+    }
+    </script>
 </head>
 
 <body>
@@ -44,7 +78,7 @@
 
     <!-- Navbar Start -->
     <nav class="navbar navbar-expand-lg sticky-top p-0 px-4 px-lg-5">
-        <a href="index.html" class="navbar-brand navbar-brand-modern d-flex align-items-center me-auto">
+        <a href="/" class="navbar-brand navbar-brand-modern d-flex align-items-center me-auto">
             <img class="brand-logo-sin-fondo-header" src="img/logosicorpsinfondo.png" alt="SICORP Logo">
         </a>
         <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
@@ -52,7 +86,7 @@
         </button>
         <div class="collapse navbar-collapse" id="navbarCollapse">
             <div class="navbar-nav ms-auto p-4 p-lg-0">
-                <a href="index.html" class="nav-item nav-link">Inicio</a>
+                <a href="/" class="nav-item nav-link">Inicio</a>
                 <a href="capacidades.html" class="nav-item nav-link">Capacidades</a>
                 <a href="industrias.html" class="nav-item nav-link">Industrias</a>
                 <a href="suite.html" class="nav-item nav-link">Suite SICORP</a>
@@ -72,7 +106,7 @@
             <h1 class="display-4 text-white font-secondary mb-3 animated slideInDown" style="font-weight: 800 !important;">Sobre Nosotros</h1>
             <nav aria-label="breadcrumb animated slideInDown">
                 <ol class="breadcrumb justify-content-center mb-0">
-                    <li class="breadcrumb-item"><a class="text-primary" href="index.html">Inicio</a></li>
+                    <li class="breadcrumb-item"><a class="text-primary" href="/">Inicio</a></li>
                     <li class="breadcrumb-item text-white active" aria-current="page">Nosotros</li>
                 </ol>
             </nav>
@@ -288,7 +322,7 @@
                 </div>
                 <div class="col-lg-2 col-md-6">
                     <h5 class="text-white mb-4 font-secondary">Navegación</h5>
-                    <a class="btn btn-link" href="index.html">Inicio</a>
+                    <a class="btn btn-link" href="/">Inicio</a>
                     <a class="btn btn-link" href="capacidades.html">Capacidades</a>
                     <a class="btn btn-link" href="industrias.html">Industrias</a>
                     <a class="btn btn-link" href="suite.html">Suite SICORP</a>
@@ -321,10 +355,10 @@
             <div class="copyright">
                 <div class="row">
                     <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
-                        &copy; <a class="border-bottom" href="index.html">SICORP</a>, Todos los derechos reservados.
+                        &copy; <a class="border-bottom" href="/">SICORP</a>, Todos los derechos reservados.
                     </div>
                     <div class="col-md-6 text-center text-md-end">
-                        Diseñado y Construido por <a class="border-bottom" href="index.html">SICORP</a>
+                        Diseñado y Construido por <a class="border-bottom" href="/">SICORP</a>
                     </div>
                 </div>
             </div>

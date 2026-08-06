@@ -1,0 +1,5 @@
+# robots.txt for https://sicorpsrl.com.ar/
+User-agent: *
+Allow: /
+
+Sitemap: https://sicorpsrl.com.ar/sitemap.xml
