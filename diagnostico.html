@@ -1,8 +1,15 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es-AR">
 
 <head>
     <meta charset="utf-8">
+    <!-- Google Tag Manager -->
+    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-W57SM6TH');</script>
+    <!-- End Google Tag Manager -->
     <title>Solicitar Diagnóstico - SICORP</title>
     <meta content="width=device-width, initial-scale=1.0" name="viewport">
     <meta content="Diagnostico SICORP, Transformacion Digital, Software Empresarial, Consultoria" name="keywords">
@@ -30,9 +37,14 @@
 
     <!-- Template Stylesheet -->
     <link href="css/style.css" rel="stylesheet">
+    <link rel="canonical" href="https://sicorpsrl.com.ar/diagnostico.html">
 </head>
 
 <body>
+    <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-W57SM6TH"
+    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
     <!-- Spinner Start -->
     <div id="spinner" class="show bg-dark position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
         <div class="spinner-border text-primary" style="width: 3rem; height: 3rem;" role="status">
@@ -45,22 +57,32 @@
     <!-- Navbar Start -->
     <nav class="navbar navbar-expand-lg sticky-top p-0 px-4 px-lg-5">
         <a href="/" class="navbar-brand navbar-brand-modern d-flex align-items-center me-auto">
-            <img class="brand-logo-sin-fondo-header" src="img/logosicorpsinfondo.png" alt="SICORP Logo">
+            <img class="brand-logo-sin-fondo-header" src="/img/logosicorpsinfondo.png" alt="SICORP — Organizaciones Inteligentes">
         </a>
-        <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
+        <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-label="Abrir navegación">
             <span class="navbar-toggler-icon"></span>
         </button>
         <div class="collapse navbar-collapse" id="navbarCollapse">
             <div class="navbar-nav ms-auto p-4 p-lg-0">
                 <a href="/" class="nav-item nav-link">Inicio</a>
-                <a href="capacidades.html" class="nav-item nav-link">Capacidades</a>
-                <a href="industrias.html" class="nav-item nav-link">Industrias</a>
-                <a href="suite.html" class="nav-item nav-link">Suite SICORP</a>
-                <a href="casos.html" class="nav-item nav-link">Casos de Éxito</a>
-                <a href="ia.html" class="nav-item nav-link"><span class="sicorp-si">Si</span>Copilot</a>
-                <a href="nosotros.html" class="nav-item nav-link">Nosotros</a>
+                <div class="nav-item dropdown">
+                    <a href="/suite.html" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Soluciones</a>
+                    <div class="dropdown-menu m-0">
+                        <a href="/soluciones/sierp/" class="dropdown-item"><span class="sicorp-si">Si</span>ERP — Gestión Empresarial</a>
+                        <a href="/soluciones/sisync/" class="dropdown-item"><span class="sicorp-si">Si</span>Sync — Gestión de RRHH</a>
+                        <a href="/soluciones/siprov/" class="dropdown-item"><span class="sicorp-si">Si</span>Prov — Compras y Proveedores</a>
+                        <a href="/soluciones/sicopilot/" class="dropdown-item"><span class="sicorp-si">Si</span>Copilot — IA Empresarial</a>
+                        <a href="/soluciones/sicheck/" class="dropdown-item"><span class="sicorp-si">Si</span>Check — Asistencia Móvil</a>
+                        <div class="dropdown-divider"></div>
+                        <a href="/suite.html" class="dropdown-item">Ver toda la Suite SICORP</a>
+                    </div>
+                </div>
+                <a href="/capacidades.html" class="nav-item nav-link">Capacidades</a>
+                <a href="/industrias.html" class="nav-item nav-link">Industrias</a>
+                <a href="/casos.html" class="nav-item nav-link">Casos de Éxito</a>
+                <a href="/nosotros.html" class="nav-item nav-link">Nosotros</a>
             </div>
-            <a href="diagnostico.html" class="btn btn-primary ms-lg-4 rounded-pill px-4 active" style="font-size: 13px; font-weight: 600; white-space: nowrap;">Agendar Diagnóstico</a>
+            <a href="/diagnostico.html?origen=navbar" class="btn btn-primary ms-lg-4 rounded-pill px-4 active" style="font-size: 13px; font-weight: 600; white-space: nowrap;">Solicitá una demo</a>
         </div>
     </nav>
     <!-- Navbar End -->
@@ -113,7 +135,24 @@
                 <div class="col-lg-6 wow fadeIn" data-wow-delay="0.5s">
                     <div class="p-5 bg-dark rounded border border-secondary">
                         <form id="diagnosticForm" onsubmit="sendDiagnostic(event)">
+                            <input type="hidden" id="originField" name="origen" value="">
+                            <input type="hidden" id="utmSourceField" name="utm_source" value="">
+                            <input type="hidden" id="utmMediumField" name="utm_medium" value="">
+                            <input type="hidden" id="utmCampaignField" name="utm_campaign" value="">
+                            <input type="hidden" id="referrerField" name="referrer" value="">
                             <div class="row g-3">
+                                <div class="col-md-12">
+                                    <label for="product" class="form-label text-white small">Solución o área de interés</label>
+                                    <select class="form-select bg-secondary text-white border-secondary" id="product" style="padding: 12px;">
+                                        <option value="Diagnóstico General">Diagnóstico General / Suite SICORP</option>
+                                        <option value="SiSync">SiSync — Gestión Integral de RRHH y App Empleados</option>
+                                        <option value="SiERP">SiERP — Gestión Empresarial Integral</option>
+                                        <option value="SiProv">SiProv — Compras y Proveedores</option>
+                                        <option value="SiCopilot">SiCopilot — Inteligencia Artificial Empresarial</option>
+                                        <option value="SiCheck">SiCheck — Control de Asistencia Móvil</option>
+                                        <option value="Otra solución">Otra solución (SiFleet, SiHabs, SiEscri, SiStore)</option>
+                                    </select>
+                                </div>
                                 <div class="col-md-12">
                                     <label for="name" class="form-label text-white small">Nombre completo</label>
                                     <input type="text" class="form-control bg-secondary text-white border-secondary" id="name" required style="padding: 12px;">
@@ -127,11 +166,11 @@
                                     <input type="tel" class="form-control bg-secondary text-white border-secondary" id="phone" placeholder="Ej: +5493364027967" required style="padding: 12px;">
                                 </div>
                                 <div class="col-12">
-                                    <label for="challenge" class="form-label text-white small">Desafío principal o cuello de botella a resolver</label>
-                                    <textarea class="form-control bg-secondary text-white border-secondary" id="challenge" rows="4" placeholder="Descríbenos brevemente qué proceso o área te gustaría hacer más inteligente..." required style="padding: 12px;"></textarea>
+                                    <label for="challenge" class="form-label text-white small">Desafío principal o proceso a optimizar</label>
+                                    <textarea class="form-control bg-secondary text-white border-secondary" id="challenge" rows="4" placeholder="Contanos brevemente qué proceso o área te gustaría digitalizar o integrar..." required style="padding: 12px;"></textarea>
                                 </div>
                                 <div class="col-12 mt-4">
-                                    <button class="btn btn-primary w-100 py-3 rounded" type="submit">Solicitar Diagnóstico SICORP</button>
+                                    <button class="btn btn-primary w-100 py-3 rounded" type="submit">Solicitar Demostración / Diagnóstico</button>
                                 </div>
                             </div>
                         </form>
@@ -176,17 +215,17 @@
                     <p class="mb-2"><i class="far fa-clock text-primary me-3"></i>Lunes a Viernes: 9:00 a 15:00 hs</p>
                 </div>
                 <div class="col-lg-3 col-md-6">
-                    <h5 class="text-white mb-4 font-secondary">Ecosistema</h5>
-                    <a class="btn btn-link" href="suite.html#sierp"><span class="sicorp-si">Si</span>ERP (Operaciones)</a>
-                    <a class="btn btn-link" href="suite.html#sicheck"><span class="sicorp-si">Si</span>Check (Personas)</a>
-                    <a class="btn btn-link" href="suite.html#sisync"><span class="sicorp-si">Si</span>Sync (Conectividad)</a>
-                    <a class="btn btn-link" href="suite.html#sifleet"><span class="sicorp-si">Si</span>Fleet (Logística)</a>
-                    <a class="btn btn-link" href="suite.html#siprov"><span class="sicorp-si">Si</span>Prov (Compras)</a>
-                    <a class="btn btn-link" href="suite.html#sistore"><span class="sicorp-si">Si</span>Store (Comercio)</a>
-                    <a class="btn btn-link" href="suite.html#sihabs"><span class="sicorp-si">Si</span>Habs (Gobierno)</a>
-                    <a class="btn btn-link" href="suite.html#siescri"><span class="sicorp-si">Si</span>Escri (Legales)</a>
-                    <a class="btn btn-link" href="suite.html#siticket"><span class="sicorp-si">Si</span>Ticket (Soporte)</a>
-                    <a class="btn btn-link" href="ia.html"><span class="sicorp-si">Si</span>Copilot (Centro de Inteligencia)</a>
+                    <h5 class="text-white mb-4 font-secondary">Soluciones</h5>
+                    <a class="btn btn-link" href="/soluciones/sierp/"><span class="sicorp-si">Si</span>ERP (Gestión Empresarial)</a>
+                    <a class="btn btn-link" href="/soluciones/sisync/"><span class="sicorp-si">Si</span>Sync (Gestión de RRHH)</a>
+                    <a class="btn btn-link" href="/soluciones/siprov/"><span class="sicorp-si">Si</span>Prov (Compras y Proveedores)</a>
+                    <a class="btn btn-link" href="/soluciones/sicopilot/"><span class="sicorp-si">Si</span>Copilot (IA Empresarial)</a>
+                    <a class="btn btn-link" href="/soluciones/sicheck/"><span class="sicorp-si">Si</span>Check (Asistencia Móvil)</a>
+                    <a class="btn btn-link" href="/suite.html#sifleet"><span class="sicorp-si">Si</span>Fleet (Gestión de Flotas)</a>
+                    <a class="btn btn-link" href="/suite.html#sistore"><span class="sicorp-si">Si</span>Store (Gestión de Tiendas)</a>
+                    <a class="btn btn-link" href="/suite.html#sihabs"><span class="sicorp-si">Si</span>Habs (Habilitaciones)</a>
+                    <a class="btn btn-link" href="/suite.html#siescri"><span class="sicorp-si">Si</span>Escri (Procesos Notariales)</a>
+                    <a class="btn btn-link" href="/suite.html#siticket"><span class="sicorp-si">Si</span>Ticket (Soporte)</a>
                 </div>
             </div>
         </div>
@@ -222,19 +261,54 @@
     <script src="lib/lightbox/js/lightbox.min.js"></script>
 
     <!-- Template Javascript -->
-    <script src="js/main.js"></script>
+    <script src="/js/main.js"></script>
+    <script src="/js/tracking.js"></script>
 
-    <!-- WhatsApp Form Handler -->
+    <!-- WhatsApp Form Handler & Origin Attribution -->
     <script>
+        (function initOriginAttribution() {
+            var params = new URLSearchParams(window.location.search);
+            var attr = window.SICORPTracking ? window.SICORPTracking.getAttribution() : {};
+            var origen = (params.get('origen') || attr.origen || 'directo').toLowerCase();
+
+            document.getElementById('originField').value = origen;
+            document.getElementById('utmSourceField').value = params.get('utm_source') || attr.utm_source || '';
+            document.getElementById('utmMediumField').value = params.get('utm_medium') || attr.utm_medium || '';
+            document.getElementById('utmCampaignField').value = params.get('utm_campaign') || attr.utm_campaign || '';
+            document.getElementById('referrerField').value = attr.referrer || document.referrer || '';
+
+            var productSelect = document.getElementById('product');
+            if (origen.indexOf('sisync') !== -1) productSelect.value = 'SiSync';
+            else if (origen.indexOf('sierp') !== -1) productSelect.value = 'SiERP';
+            else if (origen.indexOf('siprov') !== -1) productSelect.value = 'SiProv';
+            else if (origen.indexOf('sicopilot') !== -1) productSelect.value = 'SiCopilot';
+            else if (origen.indexOf('sicheck') !== -1) productSelect.value = 'SiCheck';
+        })();
+
         function sendDiagnostic(event) {
             event.preventDefault();
             
+            var product = document.getElementById('product').value;
             var name = document.getElementById('name').value;
             var company = document.getElementById('company').value;
             var phone = document.getElementById('phone').value;
             var challenge = document.getElementById('challenge').value;
+            var origen = document.getElementById('originField').value || 'directo';
+            var utmSource = document.getElementById('utmSourceField').value;
+            var utmCampaign = document.getElementById('utmCampaignField').value;
+
+            if (window.SICORPTracking) {
+                window.SICORPTracking.trackEvent('demo_request_submitted', {
+                    form_name: 'diagnostico_demo',
+                    producto_interes: product,
+                    origen: origen,
+                    utm_source: utmSource,
+                    utm_campaign: utmCampaign
+                });
+            }
             
-            var message = "Hola equipo de SICORP, mi nombre es " + name + " de la organización " + company + ". Me contacto desde la web para solicitar un diagnóstico operativo. Mi teléfono es " + phone + " y nuestro desafío principal es: " + challenge;
+            var originMeta = " [Origen: " + origen + (utmSource ? " | Fuente: " + utmSource : "") + "]";
+            var message = "Hola equipo de SICORP, mi nombre es " + name + " de la organización " + company + ". Me contacto desde la web por " + product + " para solicitar una demostración/diagnóstico. Mi teléfono es " + phone + " y nuestro desafío principal es: " + challenge + originMeta;
             
             var encodedMessage = encodeURIComponent(message);
             var whatsappUrl = "https://wa.me/5493364027967?text=" + encodedMessage;

@@ -20,6 +20,11 @@
     --bs-body-color: var(--grey);
 }
 
+html, body {
+    overflow-x: clip;
+    max-width: 100%;
+}
+
 body {
     background-color: var(--bg-primary) !important;
     color: var(--grey) !important;
@@ -1680,4 +1685,130 @@ h1, h2, h3, h4, h5, h6, .h1, .h2, .h3, .h4, .h5, .h6 {
     text-transform: inherit !important;
     letter-spacing: inherit !important;
     color: var(--primary) !important;
+}
+
+/* ==========================================================================
+   FASE 1 - PÁGINAS DE SOLUCIONES, DROPDOWN Y ACORDEÓN FAQ (DARK MODE)
+   ========================================================================== */
+.navbar .dropdown-menu {
+    background-color: #0D2536 !important;
+    border: 1px solid rgba(37, 211, 102, 0.2) !important;
+    border-radius: 10px;
+    padding: 8px;
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+}
+
+.navbar .dropdown-item {
+    color: var(--grey) !important;
+    border-radius: 6px;
+    padding: 8px 14px;
+    font-size: 0.9rem;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.navbar .dropdown-item:hover,
+.navbar .dropdown-item:focus,
+.navbar .dropdown-item.active {
+    background-color: rgba(37, 211, 102, 0.12) !important;
+    color: var(--white) !important;
+}
+
+.navbar .dropdown-divider {
+    border-top-color: rgba(255, 255, 255, 0.1);
+}
+
+.priority-solution-card {
+    background: rgba(19, 39, 56, 0.65) !important;
+    border: 1px solid rgba(255, 255, 255, 0.08) !important;
+    border-radius: 12px !important;
+    transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.priority-solution-card:hover {
+    transform: translateY(-4px);
+    border-color: rgba(37, 211, 102, 0.45) !important;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+}
+
+.solution-feature-card {
+    background: rgba(19, 39, 56, 0.55);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 12px;
+    padding: 1.5rem;
+    height: 100%;
+    transition: border-color 0.25s ease, transform 0.25s ease;
+}
+
+.solution-feature-card:hover {
+    border-color: rgba(37, 211, 102, 0.35);
+    transform: translateY(-2px);
+}
+
+.solution-faq .accordion-item {
+    background-color: rgba(19, 39, 56, 0.65);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 10px !important;
+    margin-bottom: 12px;
+    overflow: hidden;
+}
+
+.solution-faq .accordion-button {
+    background-color: transparent;
+    color: var(--white) !important;
+    font-family: var(--font-secondary);
+    font-weight: 600;
+    padding: 1.1rem 1.25rem;
+    box-shadow: none !important;
+}
+
+.solution-faq .accordion-button:not(.collapsed) {
+    background-color: rgba(37, 211, 102, 0.08);
+    color: var(--primary) !important;
+}
+
+.solution-faq .accordion-button::after {
+    filter: invert(1) brightness(1.5);
+}
+
+.solution-faq .accordion-body {
+    color: var(--grey);
+    border-top: 1px solid rgba(255, 255, 255, 0.06);
+    padding: 1.1rem 1.25rem;
+    line-height: 1.7;
+}
+
+.video-showcase-frame {
+    background: linear-gradient(145deg, rgba(10, 31, 45, 0.95) 0%, rgba(19, 39, 56, 0.85) 100%);
+    border: 1px solid rgba(37, 211, 102, 0.25);
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 14px 40px rgba(0, 0, 0, 0.35);
+}
+
+.video-showcase-placeholder {
+    min-height: 280px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 2.25rem 1.5rem;
+    background: radial-gradient(circle at center, rgba(37, 211, 102, 0.08) 0%, rgba(10, 31, 45, 0.96) 72%);
+}
+
+.solution-industry-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 16px;
+    border-radius: 999px;
+    background: rgba(19, 39, 56, 0.8);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    color: var(--white);
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.solution-industry-pill i {
+    color: var(--primary);
 }

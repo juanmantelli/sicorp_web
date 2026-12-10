@@ -1,8 +1,15 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es-AR">
 
 <head>
     <meta charset="utf-8">
+    <!-- Google Tag Manager -->
+    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-W57SM6TH');</script>
+    <!-- End Google Tag Manager -->
     <title>Nosotros - SICORP</title>
     <meta content="width=device-width, initial-scale=1.0" name="viewport">
     <meta content="Nosotros, Leandro Moisello, Juan Pablo Mantelli, Metodo SICORP, Vision, Mision" name="keywords">
@@ -26,7 +33,10 @@
     <link href="lib/lightbox/css/lightbox.min.css" rel="stylesheet">
 
     <!-- Customized Bootstrap Stylesheet -->
-    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <link href="/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Template Stylesheet -->
+    <link href="/css/style.css" rel="stylesheet">
 
     <!-- Structured Data / JSON-LD Schema -->
     <script type="application/ld+json">
@@ -64,9 +74,14 @@
       ]
     }
     </script>
+    <link rel="canonical" href="https://sicorpsrl.com.ar/nosotros.html">
 </head>
 
 <body>
+    <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-W57SM6TH"
+    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
     <!-- Spinner Start -->
     <div id="spinner" class="show bg-dark position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
         <div class="spinner-border text-primary" style="width: 3rem; height: 3rem;" role="status">
@@ -79,22 +94,32 @@
     <!-- Navbar Start -->
     <nav class="navbar navbar-expand-lg sticky-top p-0 px-4 px-lg-5">
         <a href="/" class="navbar-brand navbar-brand-modern d-flex align-items-center me-auto">
-            <img class="brand-logo-sin-fondo-header" src="img/logosicorpsinfondo.png" alt="SICORP Logo">
+            <img class="brand-logo-sin-fondo-header" src="/img/logosicorpsinfondo.png" alt="SICORP — Organizaciones Inteligentes">
         </a>
-        <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
+        <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-label="Abrir navegación">
             <span class="navbar-toggler-icon"></span>
         </button>
         <div class="collapse navbar-collapse" id="navbarCollapse">
             <div class="navbar-nav ms-auto p-4 p-lg-0">
                 <a href="/" class="nav-item nav-link">Inicio</a>
-                <a href="capacidades.html" class="nav-item nav-link">Capacidades</a>
-                <a href="industrias.html" class="nav-item nav-link">Industrias</a>
-                <a href="suite.html" class="nav-item nav-link">Suite SICORP</a>
-                <a href="casos.html" class="nav-item nav-link">Casos de Éxito</a>
-                <a href="ia.html" class="nav-item nav-link"><span class="sicorp-si">Si</span>Copilot</a>
-                <a href="nosotros.html" class="nav-item nav-link active">Nosotros</a>
+                <div class="nav-item dropdown">
+                    <a href="/suite.html" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Soluciones</a>
+                    <div class="dropdown-menu m-0">
+                        <a href="/soluciones/sierp/" class="dropdown-item"><span class="sicorp-si">Si</span>ERP — Gestión Empresarial</a>
+                        <a href="/soluciones/sisync/" class="dropdown-item"><span class="sicorp-si">Si</span>Sync — Gestión de RRHH</a>
+                        <a href="/soluciones/siprov/" class="dropdown-item"><span class="sicorp-si">Si</span>Prov — Compras y Proveedores</a>
+                        <a href="/soluciones/sicopilot/" class="dropdown-item"><span class="sicorp-si">Si</span>Copilot — IA Empresarial</a>
+                        <a href="/soluciones/sicheck/" class="dropdown-item"><span class="sicorp-si">Si</span>Check — Asistencia Móvil</a>
+                        <div class="dropdown-divider"></div>
+                        <a href="/suite.html" class="dropdown-item">Ver toda la Suite SICORP</a>
+                    </div>
+                </div>
+                <a href="/capacidades.html" class="nav-item nav-link">Capacidades</a>
+                <a href="/industrias.html" class="nav-item nav-link">Industrias</a>
+                <a href="/casos.html" class="nav-item nav-link">Casos de Éxito</a>
+                <a href="/nosotros.html" class="nav-item nav-link active">Nosotros</a>
             </div>
-            <a href="diagnostico.html" class="btn btn-primary ms-lg-4 rounded-pill px-4" style="font-size: 13px; font-weight: 600; white-space: nowrap;">Agendar Diagnóstico</a>
+            <a href="/diagnostico.html?origen=navbar" class="btn btn-primary ms-lg-4 rounded-pill px-4" style="font-size: 13px; font-weight: 600; white-space: nowrap;">Solicitá una demo</a>
         </div>
     </nav>
     <!-- Navbar End -->
@@ -154,7 +179,7 @@
         <div class="container">
             <div class="text-center mx-auto mb-5 wow fadeInUp" data-wow-delay="0.1s" style="max-width: 600px;">
                 <h6 class="text-primary font-secondary text-uppercase mb-2" style="letter-spacing: 2px;">El Método SICORP</h6>
-                <h1 class="mb-4" style="font-weight: 700 !important; font-size: 2.2rem;">6 Etapas de Transformación Organizacional</h1>
+                <h2 class="mb-4" style="font-weight: 700 !important; font-size: 2.2rem;">6 Etapas de Transformación Organizacional</h2>
                 <p>Nuestra consultoría e implementaciones tecnológicas siguen un proceso estructurado continuo de adaptación y mejora.</p>
             </div>
             <div class="row g-4">
@@ -211,7 +236,7 @@
         <div class="container">
             <div class="text-center mx-auto mb-5 wow fadeInUp" data-wow-delay="0.1s" style="max-width: 800px;">
                 <h6 class="text-primary font-secondary text-uppercase mb-2" style="letter-spacing: 2px;">Liderazgo y Experiencia</h6>
-                <h1 class="mb-4" style="font-weight: 700 !important; font-size: 2.2rem;">Liderazgo y Experiencia</h1>
+                <h2 class="mb-4" style="font-weight: 700 !important; font-size: 2.2rem;">Liderazgo y Experiencia</h2>
                 <p class="fs-5 text-muted">Más de 10 años acompañando organizaciones públicas y privadas en procesos de transformación digital, integración operativa e inteligencia organizacional.</p>
             </div>
             <div class="row g-4">
@@ -337,17 +362,17 @@
                     <p class="mb-2"><i class="far fa-clock text-primary me-3"></i>Lunes a Viernes: 9:00 a 15:00 hs</p>
                 </div>
                 <div class="col-lg-3 col-md-6">
-                    <h5 class="text-white mb-4 font-secondary">Ecosistema</h5>
-                    <a class="btn btn-link" href="suite.html#sierp"><span class="sicorp-si">Si</span>ERP (Operaciones)</a>
-                    <a class="btn btn-link" href="suite.html#sicheck"><span class="sicorp-si">Si</span>Check (Personas)</a>
-                    <a class="btn btn-link" href="suite.html#sisync"><span class="sicorp-si">Si</span>Sync (Conectividad)</a>
-                    <a class="btn btn-link" href="suite.html#sifleet"><span class="sicorp-si">Si</span>Fleet (Logística)</a>
-                    <a class="btn btn-link" href="suite.html#siprov"><span class="sicorp-si">Si</span>Prov (Compras)</a>
-                    <a class="btn btn-link" href="suite.html#sistore"><span class="sicorp-si">Si</span>Store (Comercio)</a>
-                    <a class="btn btn-link" href="suite.html#sihabs"><span class="sicorp-si">Si</span>Habs (Gobierno)</a>
-                    <a class="btn btn-link" href="suite.html#siescri"><span class="sicorp-si">Si</span>Escri (Legales)</a>
-                    <a class="btn btn-link" href="suite.html#siticket"><span class="sicorp-si">Si</span>Ticket (Soporte)</a>
-                    <a class="btn btn-link" href="ia.html"><span class="sicorp-si">Si</span>Copilot (Centro de Inteligencia)</a>
+                    <h5 class="text-white mb-4 font-secondary">Soluciones</h5>
+                    <a class="btn btn-link" href="/soluciones/sierp/"><span class="sicorp-si">Si</span>ERP (Gestión Empresarial)</a>
+                    <a class="btn btn-link" href="/soluciones/sisync/"><span class="sicorp-si">Si</span>Sync (Gestión de RRHH)</a>
+                    <a class="btn btn-link" href="/soluciones/siprov/"><span class="sicorp-si">Si</span>Prov (Compras y Proveedores)</a>
+                    <a class="btn btn-link" href="/soluciones/sicopilot/"><span class="sicorp-si">Si</span>Copilot (IA Empresarial)</a>
+                    <a class="btn btn-link" href="/soluciones/sicheck/"><span class="sicorp-si">Si</span>Check (Asistencia Móvil)</a>
+                    <a class="btn btn-link" href="/suite.html#sifleet"><span class="sicorp-si">Si</span>Fleet (Gestión de Flotas)</a>
+                    <a class="btn btn-link" href="/suite.html#sistore"><span class="sicorp-si">Si</span>Store (Gestión de Tiendas)</a>
+                    <a class="btn btn-link" href="/suite.html#sihabs"><span class="sicorp-si">Si</span>Habs (Habilitaciones)</a>
+                    <a class="btn btn-link" href="/suite.html#siescri"><span class="sicorp-si">Si</span>Escri (Procesos Notariales)</a>
+                    <a class="btn btn-link" href="/suite.html#siticket"><span class="sicorp-si">Si</span>Ticket (Soporte)</a>
                 </div>
             </div>
         </div>
@@ -383,7 +408,8 @@
     <script src="lib/lightbox/js/lightbox.min.js"></script>
 
     <!-- Template Javascript -->
-    <script src="js/main.js"></script>
+    <script src="/js/main.js"></script>
+    <script src="/js/tracking.js"></script>
 </body>
 
 </html>

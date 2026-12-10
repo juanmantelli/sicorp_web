@@ -1,0 +1,779 @@
+[
+  {
+    "slug": "sisync",
+    "prefix": "Si",
+    "suffix": "Sync",
+    "name": "SiSync",
+    "badge": "GESTIÓN INTEGRAL DE RRHH",
+    "seo_title": "SiSync | Software de RRHH y app para empleados | SICORP",
+    "meta_description": "Gestioná asistencia, novedades, turnos, convenios y licencias con SiSync. App para empleados con geolocalización e integración con cualquier ERP, incluido SiERP.",
+    "keywords": "SiSync, software de RRHH, gestión de recursos humanos, app para empleados, fichadas con geolocalización, control de asistencia, novedades laborales, convenios laborales, integración ERP, SICORP",
+    "h1": "Gestión integral de recursos humanos y autogestión de empleados.",
+    "subtitle": "Plataforma integral de gestión de RRHH que conecta a los empleados, los procesos laborales y los sistemas de gestión empresarial.",
+    "presentation": "SiSync conecta la gestión de recursos humanos con la operación diaria de la empresa. Centraliza la información laboral, automatiza el control de asistencia, turnos, horas extras, adicionales y convenios colectivos, y prepara las novedades listas para la liquidación de sueldos integrándose con cualquier ERP, incluido SiERP.",
+    "highlight_box": {
+      "badge": "APP PARA EMPLEADOS",
+      "title": "Autogestión laboral desde el celular",
+      "description": "Reducí la carga administrativa de RRHH dándole a cada colaborador un canal directo, ordenado y trazable desde su teléfono.",
+      "items": [
+        {
+          "icon": "fa-location-dot",
+          "title": "Fichadas con geolocalización",
+          "text": "Registro de ingresos y egresos validados geográficamente para personal en planta, sucursales o en campo."
+        },
+        {
+          "icon": "fa-file-medical",
+          "title": "Envío de certificados",
+          "text": "Carga digital de certificados médicos y documentación respaldatoria directo desde la app, sin papeles perdidos."
+        },
+        {
+          "icon": "fa-calendar-check",
+          "title": "Solicitud de licencias",
+          "text": "Gestión de pedidos de vacaciones, permisos y licencias con seguimiento de estado y aprobaciones."
+        },
+        {
+          "icon": "fa-comments",
+          "title": "Mensajes y comunicación interna",
+          "text": "Recepción de notificaciones, avisos operativos y comunicación formal entre la organización y cada colaborador."
+        }
+      ]
+    },
+    "problems": [
+      {
+        "title": "Planillas manuales y errores en liquidación",
+        "text": "Consolidar fichadas, horas extras, ausentismo y adicionales a mano en Excel genera demoras de cierre y diferencias en los recibos."
+      },
+      {
+        "title": "Múltiples convenios y reglas complejas",
+        "text": "Gestionar distintos convenios laborales, turnos rotativos, puestos y sucursales sin un motor de reglas provoca inconsistencias frecuentes."
+      },
+      {
+        "title": "Desconexión entre RRHH y el ERP",
+        "text": "Tener relojes, novedades y sistema de gestión aislados obliga a recargar la misma información una y otra vez."
+      },
+      {
+        "title": "Comunicación informal con los empleados",
+        "text": "Certificados enviados por chat personal, licencias sin registro formal y falta de trazabilidad en los pedidos laborales."
+      }
+    ],
+    "features": [
+      {
+        "icon": "fa-clock",
+        "title": "Control de asistencia",
+        "text": "Consolidación de registros provenientes de relojes biométricos, app móvil con geolocalización y otras fuentes de fichadas."
+      },
+      {
+        "icon": "fa-calendar-days",
+        "title": "Gestión de turnos y horarios",
+        "text": "Planificación y seguimiento de turnos fijos, rotativos, guardias y esquemas horarios por sector o planta."
+      },
+      {
+        "icon": "fa-gears",
+        "title": "Automatización de novedades",
+        "text": "Procesamiento automático de ausencias, llegadas tarde, permisos y novedades laborales según las reglas de tu operación."
+      },
+      {
+        "icon": "fa-business-time",
+        "title": "Horas extras y adicionales",
+        "text": "Cálculo y validación de horas extras, nocturnidad, feriados y adicionales operativos con trazabilidad por puesto."
+      },
+      {
+        "icon": "fa-user-clock",
+        "title": "Ausentismo y licencias",
+        "text": "Seguimiento centralizado de ausencias, licencias médicas, vacaciones y documentación respaldatoria."
+      },
+      {
+        "icon": "fa-scale-balanced",
+        "title": "Múltiples convenios laborales",
+        "text": "Configuración de reglas específicas por convenio colectivo, categoría, contrato, sector y sucursal."
+      },
+      {
+        "icon": "fa-file-invoice-dollar",
+        "title": "Preparación para liquidación de sueldos",
+        "text": "Generación de novedades validadas y estructuradas listas para alimentar el proceso de liquidación en tu sistema."
+      },
+      {
+        "icon": "fa-plug",
+        "title": "Integración con cualquier ERP",
+        "text": "Conexión directa con SiERP o con el sistema de gestión y liquidación que ya utiliza tu empresa, sin obligarte a cambiar de ERP."
+      }
+    ],
+    "benefits": [
+      "Eliminá la carga manual de novedades y reducí los errores antes de cada cierre de sueldos.",
+      "Centralizá asistencia, convenios, licencias y comunicación con empleados en una sola plataforma.",
+      "Mantené tu ERP actual: SiSync se adapta a tus interfaces y procesos existentes.",
+      "Obtené visibilidad en tiempo real sobre presentismo, ausentismo y horas trabajadas por planta o sector."
+    ],
+    "differentials": [
+      "La tecnología se adapta a tu organización y a tus convenios laborales, no al revés.",
+      "No te obliga a cambiar tu ERP ni depende de un único software de terceros: se integra con cualquier ERP, incluido SiERP.",
+      "Combina gestión de RRHH, motor de reglas de novedades y app de autogestión para empleados en un mismo ecosistema.",
+      "Acompañamiento directo de SICORP como socio tecnológico en el relevamiento, implementación y evolución continua."
+    ],
+    "integrations": [
+      "Integración con cualquier ERP del mercado e integración nativa con SiERP.",
+      "Conexión con relojes biométricos y sistemas de control de acceso existentes.",
+      "Intercambio con sistemas de liquidación de sueldos según las interfaces disponibles.",
+      "Integración con SiCheck para operativos de asistencia móvil y con SiCopilot para análisis y alertas."
+    ],
+    "industries": [
+      "Industria y Manufactura",
+      "Petróleo y Gas",
+      "Logística y Distribución",
+      "Seguridad Privada",
+      "Comercio y Retail",
+      "Servicios Profesionales",
+      "Sector Público"
+    ],
+    "media": {
+      "section_title": "Mirá cómo trabaja SiSync con las fichadas",
+      "section_subtitle": "Conocé el flujo real de ingesta de fichadas, aplicación de reglas por convenio y preparación de novedades para tu ERP.",
+      "videos": [
+        {
+          "id": "sisync-fichadas",
+          "title": "Cómo trabaja SiSync con las fichadas y la liquidación",
+          "description": "Demostración del flujo operativo de SiSync: consolidación de fichadas, reglas por convenio laboral y preparación de novedades para el ERP.",
+          "url": "/videos/sisync-demo-liquidacion.mp4",
+          "poster": "/img/CAROUSEL-1.png"
+        }
+      ],
+      "screenshots": []
+    },
+    "cases": [
+      {
+        "client": "ENTRE",
+        "summary": "Unificación automática de fichadas desde múltiples relojes y plantas, aplicando reglas por convenio, sector y sucursal.",
+        "url": "/sicorp-solucion-entre.html"
+      },
+      {
+        "client": "SIJAM",
+        "summary": "Gestión de novedades laborales y reglas por contrato y convenio en operaciones industriales multi-planta.",
+        "url": "/sicorp-solucion-sijam.html"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "¿Necesito cambiar mi ERP para implementar SiSync?",
+        "answer": "No. SiSync se integra con el ERP que ya utiliza tu organización, incluido SiERP. La modalidad de integración se define durante el relevamiento según las interfaces disponibles en tu sistema actual."
+      },
+      {
+        "question": "¿Los empleados pueden fichar desde el celular?",
+        "answer": "Sí. A través de la app para empleados de SiSync, los colaboradores pueden registrar sus ingresos y egresos con geolocalización desde su dispositivo móvil."
+      },
+      {
+        "question": "¿Pueden enviar certificados y solicitar licencias desde la app?",
+        "answer": "Sí. La app permite enviar certificados médicos o documentación respaldatoria, solicitar licencias y recibir comunicaciones formales de la empresa."
+      },
+      {
+        "question": "¿SiSync soporta distintos convenios laborales y turnos rotativos?",
+        "answer": "Sí. Permite configurar reglas específicas por convenio colectivo, turno, puesto, sector y sucursal para automatizar el cálculo de horas extras, adicionales y novedades."
+      },
+      {
+        "question": "¿Cuál es la diferencia entre SiSync y SiCheck?",
+        "answer": "SiSync es la plataforma integral de gestión de recursos humanos (asistencia, turnos, novedades, convenios, licencias, app de empleados e integración con ERP). SiCheck está enfocado específicamente en el registro y control de asistencia móvil para personal operativo y distribuido."
+      }
+    ],
+    "cta_label": "Solicitá una demostración de SiSync",
+    "complementary": ["sicheck", "sierp", "sicopilot"]
+  },
+  {
+    "slug": "sierp",
+    "prefix": "Si",
+    "suffix": "ERP",
+    "name": "SiERP",
+    "badge": "GESTIÓN EMPRESARIAL INTEGRAL",
+    "seo_title": "SiERP | Software ERP adaptable a tu empresa | SICORP",
+    "meta_description": "Centralizá compras, ventas, facturación, stock, tesorería y conciliaciones bancarias con SiERP. Sistema de gestión empresarial adaptable con IA e integración externa.",
+    "keywords": "SiERP, ERP adaptable, sistema de gestión empresarial, conciliaciones bancarias, carga de facturas con IA, facturación, stock e inventarios, tesorería, SICORP",
+    "h1": "Sistema integral de gestión empresarial adaptable a tu operación.",
+    "subtitle": "Centralizá la gestión administrativa, comercial y financiera de tu empresa con un ERP que se adapta a tus procesos y conecta todas las áreas.",
+    "presentation": "SiERP integra en una sola plataforma la gestión administrativa y comercial, compras, ventas, facturación, stock, tesorería, cuentas corrientes y conciliaciones bancarias. Incorpora automatización de procesos e inteligencia artificial aplicada a la gestión, y se integra con sistemas propios y de terceros sin forzar a tu empresa a cambiar su forma de trabajar.",
+    "highlight_box": null,
+    "problems": [
+      {
+        "title": "Información fragmentada entre áreas",
+        "text": "Ventas, depósito, compras y administración trabajando en herramientas separadas generan demoras, stock desactualizado y falta de control."
+      },
+      {
+        "title": "Conciliaciones y carga administrativa manual",
+        "text": "Horas dedicadas a puntear extractos bancarios y cargar facturas de proveedores a mano aumentan el margen de error y frenan al equipo administrativo."
+      },
+      {
+        "title": "ERPs rígidos que no reflejan tu negocio",
+        "text": "Sistemas enlatados que obligan a mantener planillas paralelas porque no se adaptan a las particularidades operativas de tu empresa."
+      },
+      {
+        "title": "Falta de trazabilidad financiera y operativa",
+        "text": "Dificultad para cruzar en tiempo real facturación, cobranzas, cuentas corrientes, valores y disponibilidad de mercadería."
+      }
+    ],
+    "features": [
+      {
+        "icon": "fa-building",
+        "title": "Gestión administrativa y comercial",
+        "text": "Visión centralizada de la operación diaria conectando áreas administrativas, comerciales y operativas sobre una misma base de datos."
+      },
+      {
+        "icon": "fa-cart-shopping",
+        "title": "Compras y ventas",
+        "text": "Seguimiento completo del ciclo comercial y de abastecimiento, desde pedidos y presupuestos hasta entregas y comprobantes."
+      },
+      {
+        "icon": "fa-file-invoice",
+        "title": "Facturación integrada",
+        "text": "Emisión y registro de comprobantes vinculados directamente al movimiento de pedidos, stock y cuentas corrientes."
+      },
+      {
+        "icon": "fa-boxes-stacked",
+        "title": "Stock e inventarios",
+        "text": "Control de existencias, depósitos, movimientos internos y trazabilidad actualizada de mercadería e insumos."
+      },
+      {
+        "icon": "fa-wallet",
+        "title": "Tesorería y cuentas corrientes",
+        "text": "Administración de cobranzas, pagos, cajas, cheques, saldos de clientes y proveedores con control financiero centralizado."
+      },
+      {
+        "icon": "fa-building-columns",
+        "title": "Conciliaciones bancarias",
+        "text": "Herramientas ágiles para conciliar movimientos bancarios contra los registros del ERP, reduciendo tiempos de control manual."
+      },
+      {
+        "icon": "fa-wand-magic-sparkles",
+        "title": "IA aplicada y automatización",
+        "text": "Asistencia inteligente para agilizar la carga de facturas, validar datos y detectar posibles inconsistencias o duplicados."
+      },
+      {
+        "icon": "fa-diagram-project",
+        "title": "Integración con sistemas externos",
+        "text": "Conectividad con otras plataformas de la Suite SICORP y con sistemas propios o de terceros que ya operan en la empresa."
+      }
+    ],
+    "benefits": [
+      "Unificá la información operativa, comercial y financiera para decidir con datos confiables.",
+      "Reducí drásticamente el trabajo repetitivo en conciliaciones bancarias y carga de comprobantes.",
+      "Adaptá circuitos, reglas y reportes a la realidad de tu empresa en lugar de amoldarte a un enlatado.",
+      "Escalá modularmente integrando RRHH (SiSync), compras (SiProv), IA (SiCopilot) y logística."
+    ],
+    "differentials": [
+      "Principio SICORP: la tecnología se adapta a tu organización y a tus procesos, no al revés.",
+      "Combinación de ERP robusto con automatización real e inteligencia artificial aplicada a tareas diarias.",
+      "Arquitectura abierta para convivir e integrarse con sistemas externos, portales y herramientas existentes.",
+      "Implementación acompañada por un socio tecnológico que entiende el negocio y evoluciona junto a la empresa."
+    ],
+    "integrations": [
+      "Integración nativa con SiCopilot para carga inteligente de facturas y validación documental.",
+      "Integración directa con SiSync (novedades de RRHH) y SiProv (circuito de compras y proveedores).",
+      "Conexión con SiStore (gestión comercial), SiFleet (logística) y plataformas externas vía interfaces."
+    ],
+    "industries": [
+      "Industria y Manufactura",
+      "Logística y Distribución",
+      "Comercio y Retail",
+      "Petróleo y Gas",
+      "Servicios Profesionales",
+      "Empresas Multi-sucursal"
+    ],
+    "media": {
+      "section_title": "SiERP en acción: Conciliaciones y Carga de Facturas con IA",
+      "section_subtitle": "Dos procesos críticos de la administración diaria resueltos directamente dentro del ERP.",
+      "videos": [
+        {
+          "id": "sierp-conciliaciones",
+          "title": "Conciliaciones bancarias con SiCopilot en SiERP",
+          "description": "Cómo SiERP agiliza el proceso de conciliación bancaria y control de movimientos dentro del sistema de gestión.",
+          "url": "/videos/sierp-conciliaciones.mp4",
+          "poster": "/img/CAROUSEL-1.png"
+        },
+        {
+          "id": "sierp-facturas-ia",
+          "title": "Carga de facturas con Inteligencia Artificial en SiERP",
+          "description": "Lectura inteligente de comprobantes y carga automatizada de facturas en SiERP asistida por SiCopilot.",
+          "url": "/videos/sierp-carga-facturas-ia.mp4",
+          "poster": "/img/CAROUSEL-1.png"
+        }
+      ],
+      "screenshots": []
+    },
+    "cases": [
+      {
+        "client": "Grupo Alpina",
+        "summary": "Integración de operación comercial, stock, facturación electrónica, cobranzas, tesorería y despacho en una plataforma unificada.",
+        "url": "/sicorp-solucion-grupo-alpina.html"
+      },
+      {
+        "client": "SIJAM",
+        "summary": "Administración operativa y control centralizado integrado con la gestión de personal multi-planta.",
+        "url": "/sicorp-solucion-sijam.html"
+      },
+      {
+        "client": "VER by MT",
+        "summary": "Coordinación de gestión comercial, inventario, facturación fiscal y flujo financiero integrado.",
+        "url": "/sicorp-solucion-ver-by-mt.html"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "¿SiERP se puede adaptar a los procesos particulares de mi empresa?",
+        "answer": "Sí. A diferencia de los sistemas cerrados, SiERP está diseñado para adaptarse a los circuitos administrativos, comerciales y operativos propios de cada organización."
+      },
+      {
+        "question": "¿Incluye herramientas de inteligencia artificial para la carga de facturas?",
+        "answer": "Sí. SiERP se integra de forma nativa con SiCopilot para leer comprobantes, agilizar la carga de facturas y ayudar a detectar posibles errores o duplicaciones."
+      },
+      {
+        "question": "¿Se puede integrar con sistemas que ya tenemos funcionando?",
+        "answer": "Sí. SiERP permite integrarse tanto con el resto de las soluciones de la Suite SICORP como con sistemas externos y herramientas propias de tu empresa."
+      },
+      {
+        "question": "¿Cómo se gestionan las conciliaciones bancarias en SiERP?",
+        "answer": "SiERP cuenta con módulos específicos para vincular y conciliar movimientos bancarios con los registros de tesorería y cuentas corrientes, reduciendo el control manual."
+      }
+    ],
+    "cta_label": "Solicitá una demostración de SiERP",
+    "complementary": ["sicopilot", "siprov", "sisync"]
+  },
+  {
+    "slug": "siprov",
+    "prefix": "Si",
+    "suffix": "Prov",
+    "name": "SiProv",
+    "badge": "COMPRAS Y PROVEEDORES",
+    "seo_title": "SiProv | Software de gestión de compras y proveedores | SICORP",
+    "meta_description": "Digitalizá y controlá el circuito completo de compras con SiProv: solicitudes, autorizaciones, cotizaciones, portal de proveedores, órdenes de compra y recepciones.",
+    "keywords": "SiProv, software de compras, gestión de proveedores, portal de proveedores, órdenes de compra, solicitudes de compra, autorizaciones de compra, trazabilidad de compras, SICORP",
+    "h1": "Gestión integral de compras y proveedores con control y trazabilidad.",
+    "subtitle": "Digitalizá, automatizá y controlá el circuito completo de compras de tu organización, eliminando planillas sueltas y mejorando el control del gasto.",
+    "presentation": "SiProv ordena de punta a punta el abastecimiento de tu organización: desde la solicitud de compra de cada sector y los circuitos de autorización por jerarquía y monto, hasta el pedido de cotizaciones en el portal de proveedores, la comparación de ofertas, la emisión de órdenes de compra y el control de recepciones parciales o totales.",
+    "highlight_box": null,
+    "problems": [
+      {
+        "title": "Compras desordenadas por correo y planillas Excel",
+        "text": "Pedidos de compra dispersos en mails, mensajes y hojas de cálculo sin historial claro ni visibilidad centralizada."
+      },
+      {
+        "title": "Falta de control sobre autorizaciones y gasto",
+        "text": "Dificultad para verificar quién aprobó cada compra, bajo qué presupuesto y si el monto respetó la jerarquía definida."
+      },
+      {
+        "title": "Comparación lenta de presupuestos de proveedores",
+        "text": "Recopilar cotizaciones en distintos formatos retrasa la adjudicación y dificulta comparar condiciones de forma transparente."
+      },
+      {
+        "title": "Desfasajes entre lo pedido, lo recibido y lo facturado",
+        "text": "Sin control de recepciones parciales y totales contra la orden de compra, aumentan los desvíos y reclamos administrativos."
+      }
+    ],
+    "features": [
+      {
+        "icon": "fa-clipboard-list",
+        "title": "Solicitudes de compra por sector",
+        "text": "Cada área carga sus requerimientos de materiales o servicios de manera estandarizada y trazable."
+      },
+      {
+        "icon": "fa-sitemap",
+        "title": "Autorizaciones por jerarquía y monto",
+        "text": "Circuitos de aprobación configurables según niveles de responsabilidad, centro de costos y rangos de importe."
+      },
+      {
+        "icon": "fa-envelope-open-text",
+        "title": "Solicitud de cotizaciones",
+        "text": "Envío ágil de pedidos de precios a proveedores habilitados con plazos y especificaciones claras."
+      },
+      {
+        "icon": "fa-globe",
+        "title": "Portal de proveedores",
+        "text": "Espacio web donde los proveedores cargan sus cotizaciones, documentación y consultan el estado de sus operaciones."
+      },
+      {
+        "icon": "fa-scale-unbalanced",
+        "title": "Comparación de ofertas y adjudicación",
+        "text": "Cuadro comparativo transparente para evaluar precios, plazos y condiciones antes de adjudicar la compra."
+      },
+      {
+        "icon": "fa-file-contract",
+        "title": "Órdenes de compra y seguimiento",
+        "text": "Emisión formal de órdenes de compra con seguimiento de estado hasta el cumplimiento efectivo."
+      },
+      {
+        "icon": "fa-truck-ramp-box",
+        "title": "Recepciones parciales y totales",
+        "text": "Registro de entregas parciales o completas vinculadas a la orden de compra para controlar desvíos antes del pago."
+      },
+      {
+        "icon": "fa-shield-halved",
+        "title": "Trazabilidad, auditoría e integración",
+        "text": "Historial completo de cada decisión del circuito e integración con SiERP o con el ERP de tu organización."
+      }
+    ],
+    "benefits": [
+      "Centralizá todas las compras en un único circuito digital y eliminá la dependencia de Excel.",
+      "Mejorá el control del gasto mediante aprobaciones previas por jerarquía y monto.",
+      "Agilizá las cotizaciones y adjudicaciones con un portal transparente para tus proveedores.",
+      "Asegurá trazabilidad y respaldo de auditoría desde la solicitud inicial hasta la recepción."
+    ],
+    "differentials": [
+      "Flujos de autorización y reglas de compra adaptables a la estructura real de empresas privadas y organismos públicos.",
+      "Portal de proveedores integrado que reduce idas y vueltas administrativas por correo o teléfono.",
+      "Integración directa con SiERP y con ERPs o sistemas contables de terceros.",
+      "Implementación gradual acompañada por SICORP para ordenar el proceso sin frenar la operación diaria."
+    ],
+    "integrations": [
+      "Integración nativa con SiERP para sincronizar stock, proveedores, órdenes y cuentas por pagar.",
+      "Integración con ERPs externos y sistemas administrativos existentes.",
+      "Integración con SiCopilot para validación inteligente de facturas y documentación de proveedores."
+    ],
+    "industries": [
+      "Industria y Manufactura",
+      "Sector Público y Municipios",
+      "Petróleo y Gas",
+      "Logística y Transporte",
+      "Comercio y Retail",
+      "Servicios y Contratistas"
+    ],
+    "media": {
+      "section_title": "Mirá cómo trabaja SiProv en el circuito de compras",
+      "section_subtitle": "Conocé el circuito digital completo de compras y proveedores centralizado y auditable en una única plataforma.",
+      "videos": [
+        {
+          "id": "siprov-comercial",
+          "title": "Cómo funciona SiProv — Gestión integral de compras y proveedores",
+          "description": "Demostración del circuito digital de compras en SiProv: solicitudes, autorizaciones, cotizaciones, portal de proveedores, órdenes de compra y recepciones.",
+          "url": "/videos/siprov-comercial.mp4",
+          "poster": "/img/CAROUSEL-1.png"
+        }
+      ],
+      "screenshots": [],
+      "workflow_steps": [
+        "1. Solicitud por sector",
+        "2. Autorización por monto",
+        "3. Cotización en Portal",
+        "4. Comparativa y Adjudicación",
+        "5. Orden de Compra",
+        "6. Recepción y Auditoría"
+      ]
+    },
+    "cases": [
+      {
+        "client": "Municipalidad de San Nicolás",
+        "summary": "Digitalización del portal de proveedores, seguimiento de compras y transparencia documental en la gestión pública.",
+        "url": "/sicorp-solucion-san-nicolas.html"
+      },
+      {
+        "client": "ENTRE",
+        "summary": "Incorporación de SiProv para centralizar y controlar el circuito integral de compras y proveedores junto a su ecosistema operativo.",
+        "url": "/sicorp-solucion-entre.html"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "¿Se pueden configurar distintos niveles de aprobación según el monto de la compra?",
+        "answer": "Sí. SiProv permite definir circuitos de autorización por jerarquía, sector y rangos de importe para asegurar el control del gasto."
+      },
+      {
+        "question": "¿Los proveedores pueden cargar sus cotizaciones directamente en el sistema?",
+        "answer": "Sí. A través del portal de proveedores pueden recibir solicitudes de cotización, cargar sus ofertas y consultar el estado de sus gestiones."
+      },
+      {
+        "question": "¿SiProv permite registrar recepciones parciales de una orden de compra?",
+        "answer": "Sí. Controla tanto recepciones parciales como totales vinculadas a la orden de compra emitida, manteniendo trazabilidad completa de lo pendiente."
+      },
+      {
+        "question": "¿Necesito tener SiERP para usar SiProv?",
+        "answer": "No es obligatorio. SiProv se integra de forma nativa con SiERP y también puede integrarse con otros ERPs y sistemas administrativos."
+      }
+    ],
+    "cta_label": "Solicitá una demostración de SiProv",
+    "complementary": ["sierp", "sicopilot", "sisync"]
+  },
+  {
+    "slug": "sicopilot",
+    "prefix": "Si",
+    "suffix": "Copilot",
+    "name": "SiCopilot",
+    "badge": "INTELIGENCIA ARTIFICIAL EMPRESARIAL",
+    "seo_title": "SiCopilot | Inteligencia artificial aplicada a empresas | SICORP",
+    "meta_description": "Automatizá procesos empresariales con SiCopilot: lectura inteligente de documentos, carga automatizada de facturas, detección de duplicados y validación con IA.",
+    "keywords": "SiCopilot, inteligencia artificial para empresas, carga automatizada de facturas, lectura de documentos IA, automatización administrativa, detección de duplicados, SICORP",
+    "h1": "Inteligencia artificial aplicada a procesos reales de tu empresa.",
+    "subtitle": "Solución de inteligencia artificial orientada a automatizar tareas administrativas, reducir errores operativos y mejorar la toma de decisiones.",
+    "presentation": "SiCopilot no es un simple chatbot aislado: es una capa de inteligencia artificial integrada a la operación real de tu empresa. Lee y procesa documentos comerciales, agiliza la carga automatizada de facturas, valida información contra tus reglas de negocio, ayuda a detectar posibles errores o duplicaciones y asiste el análisis de datos según cada implementación.",
+    "highlight_box": null,
+    "problems": [
+      {
+        "title": "Horas perdidas en carga manual de facturas y documentos",
+        "text": "Equipos administrativos tipeando comprobantes, remitos y datos repetitivos en lugar de enfocarse en tareas de control y análisis."
+      },
+      {
+        "title": "Errores de tipeo y comprobantes duplicados",
+        "text": "La carga manual expone a la empresa a importes incorrectos, datos inconsistentes o facturas cargadas más de una vez."
+      },
+      {
+        "title": "Controles que llegan tarde",
+        "text": "Detectar inconsistencias recién en el cierre contable o después de autorizar un pago genera retrabajos y costos innecesarios."
+      },
+      {
+        "title": "Proyectos de IA desconectados de los sistemas de gestión",
+        "text": "Herramientas genéricas de IA que no conversan con tu ERP ni respetan los circuitos reales de tu organización."
+      }
+    ],
+    "features": [
+      {
+        "icon": "fa-file-magnifying-glass",
+        "title": "Lectura inteligente de documentos",
+        "text": "Extracción y estructuración de datos clave desde facturas, comprobantes y documentación operativa."
+      },
+      {
+        "icon": "fa-file-invoice",
+        "title": "Carga automatizada de facturas",
+        "text": "Asistencia directa para ingresar facturas al ERP reduciendo drásticamente el tipeo manual y acelerando la registración."
+      },
+      {
+        "icon": "fa-circle-check",
+        "title": "Validación de información",
+        "text": "Verificación automática de campos, coherencia de datos y consistencia contra las reglas configuradas en tu operación."
+      },
+      {
+        "icon": "fa-copy",
+        "title": "Detección de posibles errores y duplicaciones",
+        "text": "Alertas tempranas ante comprobantes repetidos, diferencias o inconsistencias antes de consolidar el movimiento."
+      },
+      {
+        "icon": "fa-robot",
+        "title": "Automatización de tareas administrativas",
+        "text": "Reducción de procesos manuales repetitivos que consumen tiempo valioso en administración, compras y operaciones."
+      },
+      {
+        "icon": "fa-network-wired",
+        "title": "Integración con sistemas empresariales",
+        "text": "Conexión nativa con SiERP y la Suite SICORP, y capacidad de integrarse con ERPs y sistemas externos."
+      },
+      {
+        "icon": "fa-chart-line",
+        "title": "Análisis inteligente de datos",
+        "text": "Según el alcance de cada implementación, permite consolidar información entre áreas para detectar anomalías y asistir decisiones."
+      }
+    ],
+    "benefits": [
+      "Acelerá la carga de facturas y liberá horas del equipo administrativo para tareas de mayor valor.",
+      "Disminuí errores de carga manual y ayudá a prevenir comprobantes duplicados.",
+      "Aplicá inteligencia artificial concreta y medible directamente sobre tus procesos actuales.",
+      "Conectá la automatización documental con tu ERP y tus circuitos de control existentes."
+    ],
+    "differentials": [
+      "IA aplicada a procesos empresariales reales, no un chatbot genérico desconectado de tu operación.",
+      "Integrado de forma nativa al ecosistema SICORP y adaptable a sistemas empresariales de terceros.",
+      "Implementación orientada a resolver cuellos de botella administrativos concretos desde el primer día.",
+      "Control humano y trazabilidad: la IA asiste, valida y alerta manteniendo el control en manos de tu equipo."
+    ],
+    "integrations": [
+      "Integración nativa con SiERP para carga automatizada de facturas y controles administrativos.",
+      "Integración con SiProv para validación de documentación y comprobantes de proveedores.",
+      "Integración con SiSync y sistemas empresariales externos según la arquitectura de cada cliente."
+    ],
+    "industries": [
+      "Industria y Manufactura",
+      "Logística y Distribución",
+      "Comercio y Retail",
+      "Petróleo y Gas",
+      "Servicios Profesionales",
+      "Sector Público"
+    ],
+    "media": {
+      "section_title": "Mirá la carga de facturas con IA en acción",
+      "section_subtitle": "Cómo SiCopilot lee, valida y agiliza el ingreso de facturas directamente en el ERP.",
+      "videos": [
+        {
+          "id": "sicopilot-facturas-ia",
+          "title": "Carga de facturas con Inteligencia Artificial en el ERP",
+          "description": "Demostración real de lectura inteligente de facturas, validación de datos y carga automatizada en el sistema de gestión.",
+          "url": "/videos/sierp-carga-facturas-ia.mp4",
+          "poster": "/img/CAROUSEL-1.png"
+        }
+      ],
+      "screenshots": []
+    },
+    "cases": [
+      {
+        "client": "Municipalidad de San Nicolás",
+        "summary": "Asistencia inteligente para auditoría documental, validación de comprobantes y agilización de trámites.",
+        "url": "/sicorp-solucion-san-nicolas.html"
+      },
+      {
+        "client": "ENTRE",
+        "summary": "Inteligencia operativa integrada sobre la gestión de personal y reglas multi-convenio.",
+        "url": "/sicorp-solucion-entre.html"
+      },
+      {
+        "client": "SIJAM",
+        "summary": "Visibilidad consolidada y controles automatizados sobre operaciones multi-planta.",
+        "url": "/sicorp-solucion-sijam.html"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "¿SiCopilot es solo un chatbot?",
+        "answer": "No. SiCopilot está orientado a automatizar procesos empresariales concretos como la lectura de documentos, la carga automatizada de facturas, la validación de información y la detección de posibles errores y duplicaciones."
+      },
+      {
+        "question": "¿Funciona únicamente con SiERP o puede integrarse con otros sistemas?",
+        "answer": "Se integra de forma nativa con SiERP y las soluciones de SICORP, y también puede integrarse con otros sistemas empresariales según las interfaces disponibles."
+      },
+      {
+        "question": "¿La carga de facturas con IA reemplaza el control del equipo administrativo?",
+        "answer": "No lo reemplaza, lo potencia: SiCopilot lee el comprobante, propone la carga y alerta posibles inconsistencias o duplicados, mientras el equipo mantiene la validación y el control final."
+      },
+      {
+        "question": "¿Qué otros procesos puede automatizar SiCopilot?",
+        "answer": "Además de la carga de facturas y procesamiento de documentos, puede aplicarse a validaciones administrativas, controles entre áreas y análisis inteligente de datos según cada implementación."
+      }
+    ],
+    "cta_label": "Solicitá una demostración de SiCopilot",
+    "complementary": ["sierp", "siprov", "sisync"]
+  },
+  {
+    "slug": "sicheck",
+    "prefix": "Si",
+    "suffix": "Check",
+    "name": "SiCheck",
+    "badge": "CONTROL DE ASISTENCIA MÓVIL",
+    "seo_title": "SiCheck | Control de asistencia móvil con geolocalización | SICORP",
+    "meta_description": "Digitalizá las fichadas de tu personal operativo y distribuido con SiCheck. Registro de ingresos y egresos desde dispositivos móviles con geolocalización.",
+    "keywords": "SiCheck, control de asistencia móvil, fichadas con geolocalización, control de personal operativo, fichadas desde el celular, contratistas, seguridad privada, SICORP",
+    "h1": "Control de asistencia móvil con geolocalización para personal operativo.",
+    "subtitle": "Digitalizá las fichadas y centralizá el registro de ingresos y egresos de equipos distribuidos en campo, obras, clientes o múltiples puestos.",
+    "presentation": "SiCheck es la solución específica de SICORP para el registro y control de asistencia desde dispositivos móviles. Pensada para empresas con personal operativo o distribuido donde instalar relojes físicos no es viable, centraliza cada ingreso y egreso con geolocalización y se integra con tus sistemas de gestión.",
+    "highlight_box": {
+      "badge": "DIFERENCIA CLAVE",
+      "title": "¿SiCheck o SiSync? Elegí según lo que necesita tu empresa",
+      "description": "Ambas soluciones forman parte del ecosistema SICORP y pueden trabajar juntas, pero tienen alcances bien definidos:",
+      "items": [
+        {
+          "icon": "fa-mobile-screen-button",
+          "title": "SiCheck — Especializado en asistencia móvil",
+          "text": "Ideal si necesitás digitalizar y centralizar rápidamente las fichadas con geolocalización de personal en calle, obras, puestos o clientes."
+        },
+        {
+          "icon": "fa-users-gear",
+          "title": "SiSync — Gestión integral de RRHH",
+          "text": "Ideal si además buscás administrar turnos, novedades, horas extras, convenios, licencias, certificados y preparación completa para liquidación."
+        }
+      ]
+    },
+    "problems": [
+      {
+        "title": "Personal distribuido sin reloj biométrico fijo",
+        "text": "En obras, servicios en clientes, logística o puestos de vigilancia no siempre es posible instalar y mantener relojes físicos."
+      },
+      {
+        "title": "Planillas en papel o mensajes sin verificación",
+        "text": "Registrar asistencia en cuadernos o grupos de mensajería impide validar horarios reales y ubicación de la fichada."
+      },
+      {
+        "title": "Demoras para saber quién está presente en cada puesto",
+        "text": "La falta de visibilidad en tiempo real dificulta cubrir ausencias operativas a tiempo y controlar el cumplimiento de servicios."
+      },
+      {
+        "title": "Retrabajo para consolidar registros de asistencia",
+        "text": "Recopilar reportes sueltos de supervisores cada semana o quincena consume horas y genera errores de transcripción."
+      }
+    ],
+    "features": [
+      {
+        "icon": "fa-mobile-screen",
+        "title": "Fichadas desde dispositivos móviles",
+        "text": "Registro simple y rápido de asistencia desde teléfonos móviles sin necesidad de infraestructura de relojes fijos."
+      },
+      {
+        "icon": "fa-location-crosshairs",
+        "title": "Geolocalización en cada registro",
+        "text": "Captura de ubicación geográfica al momento de fichar para validar presencia en el puesto, obra o sede asignada."
+      },
+      {
+        "icon": "fa-hard-hat",
+        "title": "Control de personal operativo",
+        "text": "Seguimiento pensado para cuadrillas, contratistas, guardias, técnicos en calle y equipos fuera de oficina."
+      },
+      {
+        "icon": "fa-right-to-bracket",
+        "title": "Registro de ingresos y egresos",
+        "text": "Trazabilidad clara de horarios de entrada y salida de cada colaborador por fecha y lugar de trabajo."
+      },
+      {
+        "icon": "fa-server",
+        "title": "Centralización de registros",
+        "text": "Toda la información de asistencia consolidada en una única plataforma de consulta para supervisores y administración."
+      },
+      {
+        "icon": "fa-link",
+        "title": "Integración con sistemas de gestión",
+        "text": "Conexión directa con SiSync, SiERP o con el sistema de gestión que ya utiliza tu organización."
+      }
+    ],
+    "benefits": [
+      "Digitalizá las fichadas de personal distribuido sin invertir en relojes físicos en cada ubicación.",
+      "Validá horarios y ubicación real de ingresos y egresos con geolocalización.",
+      "Obtené visibilidad centralizada de la asistencia operativa sin planillas en papel.",
+      "Escalá fácilmente hacia la gestión integral de RRHH conectando SiCheck con SiSync."
+    ],
+    "differentials": [
+      "Enfoque concreto y ágil para resolver el control de asistencia móvil sin sobredimensionar la implementación.",
+      "Adaptable a la dinámica real de empresas contratistas, industrias, seguridad privada y servicios en campo.",
+      "Integración directa con SiSync y otros sistemas de gestión cuando la empresa necesita crecer en procesos de RRHH.",
+      "Acompañamiento técnico y operativo directo del equipo de SICORP."
+    ],
+    "integrations": [
+      "Integración nativa con SiSync para transformar fichadas en novedades laborales y reglas de convenio.",
+      "Integración con SiERP y sistemas de gestión empresarial o liquidación existentes."
+    ],
+    "industries": [
+      "Empresas con personal distribuido",
+      "Contratistas y Obras",
+      "Industria y Manufactura",
+      "Seguridad Privada",
+      "Servicios Técnicos y Mantenimiento",
+      "Logística y Distribución"
+    ],
+    "media": {
+      "section_title": "Mirá cómo funciona SiCheck",
+      "section_subtitle": "Conocé el registro de asistencia móvil con geolocalización y la centralización de ingresos y egresos.",
+      "videos": [
+        {
+          "id": "sicheck-funcionamiento",
+          "title": "Cómo funciona SiCheck — Control de asistencia móvil",
+          "description": "Demostración del funcionamiento de SiCheck para fichadas móviles con geolocalización y control de personal operativo.",
+          "url": "/videos/sicheck-funcionamiento.mp4",
+          "poster": "/img/CAROUSEL-1.png"
+        }
+      ],
+      "screenshots": []
+    },
+    "cases": [
+      {
+        "client": "SIJAM",
+        "summary": "Control de asistencia de personal operativo en múltiples plantas industriales integrado a la gestión central.",
+        "url": "/sicorp-solucion-sijam.html"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "¿Cuál es la diferencia entre SiCheck y SiSync?",
+        "answer": "SiCheck está especializado en el registro y control de asistencia móvil con geolocalización. SiSync abarca la gestión integral de recursos humanos: asistencia, turnos, novedades, horas extras, convenios, ausentismo, licencias, certificados e integración con cualquier ERP."
+      },
+      {
+        "question": "¿Sirve para personal que trabaja en obras, clientes o puestos rotativos?",
+        "answer": "Sí. SiCheck está pensado especialmente para personal distribuido, contratistas, seguridad privada, servicios e industrias donde los colaboradores fichan desde distintas ubicaciones."
+      },
+      {
+        "question": "¿Los registros de SiCheck se pueden integrar con mi sistema actual?",
+        "answer": "Sí. Los registros centralizados de asistencia pueden integrarse con SiSync, SiERP o con otros sistemas de gestión según las interfaces disponibles."
+      },
+      {
+        "question": "¿Necesito instalar relojes biométricos físicos?",
+        "answer": "No. Las fichadas se realizan desde dispositivos móviles con geolocalización, eliminando la necesidad de hardware fijo en cada punto operativo."
+      }
+    ],
+    "cta_label": "Solicitá una demostración de SiCheck",
+    "complementary": ["sisync", "sierp", "sicopilot"]
+  }
+]

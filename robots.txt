@@ -1,5 +1,19 @@
 # robots.txt for https://sicorpsrl.com.ar/
+
+User-agent: Googlebot
+Allow: /
+Disallow: /build/
+
+User-agent: Bingbot
+Allow: /
+Disallow: /build/
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /build/
+
 User-agent: *
 Allow: /
+Disallow: /build/
 
 Sitemap: https://sicorpsrl.com.ar/sitemap.xml

@@ -2,7 +2,11 @@
 <IfModule mod_rewrite.c>
     RewriteEngine On
     RewriteBase /
-    
+
+    # 301 Redirect www to canonical non-www HTTPS
+    RewriteCond %{HTTP_HOST} ^www\.sicorpsrl\.com\.ar$ [NC]
+    RewriteRule ^(.*)$ https://sicorpsrl.com.ar/$1 [R=301,L]
+
     # 301 Redirect orphan about.html to nosotros.html
     RewriteRule ^about\.html$ /nosotros.html [R=301,L]
 </IfModule>

@@ -3,31 +3,63 @@
     <!-- Página Principal -->
     <url>
         <loc>https://sicorpsrl.com.ar/</loc>
-        <lastmod>2026-08-06</lastmod>
+        <lastmod>2026-12-09</lastmod>
         <changefreq>weekly</changefreq>
         <priority>1.0</priority>
     </url>
-    
-    <!-- Centro de Inteligencia / SiCopilot -->
+
+    <!-- Soluciones Prioritarias (URLs individuales) -->
     <url>
-        <loc>https://sicorpsrl.com.ar/ia.html</loc>
-        <lastmod>2026-08-06</lastmod>
+        <loc>https://sicorpsrl.com.ar/soluciones/sisync/</loc>
+        <lastmod>2026-12-09</lastmod>
         <changefreq>weekly</changefreq>
-        <priority>0.9</priority>
+        <priority>0.95</priority>
+    </url>
+    <url>
+        <loc>https://sicorpsrl.com.ar/soluciones/sierp/</loc>
+        <lastmod>2026-12-09</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.95</priority>
+    </url>
+    <url>
+        <loc>https://sicorpsrl.com.ar/soluciones/siprov/</loc>
+        <lastmod>2026-12-09</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.95</priority>
+    </url>
+    <url>
+        <loc>https://sicorpsrl.com.ar/soluciones/sicopilot/</loc>
+        <lastmod>2026-12-09</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.95</priority>
+    </url>
+    <url>
+        <loc>https://sicorpsrl.com.ar/soluciones/sicheck/</loc>
+        <lastmod>2026-12-09</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.95</priority>
     </url>
 
     <!-- Ecosistema Suite SICORP -->
     <url>
         <loc>https://sicorpsrl.com.ar/suite.html</loc>
-        <lastmod>2026-08-06</lastmod>
+        <lastmod>2026-12-09</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.9</priority>
+    </url>
+
+    <!-- Centro de Inteligencia / IA -->
+    <url>
+        <loc>https://sicorpsrl.com.ar/ia.html</loc>
+        <lastmod>2026-12-09</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.85</priority>
     </url>
 
     <!-- Capacidades Organizacionales -->
     <url>
         <loc>https://sicorpsrl.com.ar/capacidades.html</loc>
-        <lastmod>2026-08-06</lastmod>
+        <lastmod>2026-12-09</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -35,7 +67,7 @@
     <!-- Industrias -->
     <url>
         <loc>https://sicorpsrl.com.ar/industrias.html</loc>
-        <lastmod>2026-08-06</lastmod>
+        <lastmod>2026-12-09</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -43,7 +75,7 @@
     <!-- Casos de Éxito -->
     <url>
         <loc>https://sicorpsrl.com.ar/casos.html</loc>
-        <lastmod>2026-08-06</lastmod>
+        <lastmod>2026-12-09</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -51,15 +83,15 @@
     <!-- Nosotros -->
     <url>
         <loc>https://sicorpsrl.com.ar/nosotros.html</loc>
-        <lastmod>2026-08-06</lastmod>
+        <lastmod>2026-12-09</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
 
-    <!-- Solicitar Diagnóstico -->
+    <!-- Solicitar Diagnóstico / Demostración -->
     <url>
         <loc>https://sicorpsrl.com.ar/diagnostico.html</loc>
-        <lastmod>2026-08-06</lastmod>
+        <lastmod>2026-12-09</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -67,31 +99,31 @@
     <!-- Casos de Éxito Detallados -->
     <url>
         <loc>https://sicorpsrl.com.ar/sicorp-solucion-san-nicolas.html</loc>
-        <lastmod>2026-08-06</lastmod>
+        <lastmod>2026-12-09</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
     <url>
         <loc>https://sicorpsrl.com.ar/sicorp-solucion-entre.html</loc>
-        <lastmod>2026-08-06</lastmod>
+        <lastmod>2026-12-09</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
     <url>
         <loc>https://sicorpsrl.com.ar/sicorp-solucion-sijam.html</loc>
-        <lastmod>2026-08-06</lastmod>
+        <lastmod>2026-12-09</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
     <url>
         <loc>https://sicorpsrl.com.ar/sicorp-solucion-grupo-alpina.html</loc>
-        <lastmod>2026-08-06</lastmod>
+        <lastmod>2026-12-09</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
     <url>
         <loc>https://sicorpsrl.com.ar/sicorp-solucion-ver-by-mt.html</loc>
-        <lastmod>2026-08-06</lastmod>
+        <lastmod>2026-12-09</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
