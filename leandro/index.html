@@ -1,0 +1,787 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#010A18" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Leandro Moisello" />
+
+  <title>Leandro Moisello · Co-Founder &amp; CEO · SICORP</title>
+  <meta name="description" content="Tarjeta digital de Leandro Moisello, Co-Founder &amp; CEO en SICORP — Organizaciones Inteligentes." />
+
+  <!-- Favicon & Canonical -->
+  <link rel="icon" href="/img/favicon.ico" />
+  <link rel="canonical" href="https://sicorpsrl.com.ar/leandro" />
+
+  <!-- Open Graph / WhatsApp / LinkedIn preview -->
+  <meta property="og:type" content="profile" />
+  <meta property="og:url" content="https://sicorpsrl.com.ar/leandro" />
+  <meta property="og:title" content="Leandro Moisello · Co-Founder &amp; CEO" />
+  <meta property="og:description" content="SICORP — Construimos el sistema operativo de las organizaciones." />
+  <meta property="og:image" content="https://sicorpsrl.com.ar/leandro/assets/logo-sicorp.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg-deep: #010A18;
+      --bg-card: #071529;
+      --bg-surface: rgba(255, 255, 255, 0.04);
+      --bg-surface-hover: rgba(98, 184, 68, 0.1);
+      --border-subtle: rgba(255, 255, 255, 0.08);
+      --border-accent: rgba(98, 184, 68, 0.35);
+      --green: #62B844;
+      --green-bright: #74CF55;
+      --green-glow: rgba(98, 184, 68, 0.25);
+      --text-primary: #F8FAFC;
+      --text-secondary: #94A3B8;
+      --text-muted: #64748B;
+      --radius-lg: 24px;
+      --radius-md: 16px;
+      --radius-sm: 12px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html, body {
+      min-height: 100%;
+      background-color: var(--bg-deep);
+      color: var(--text-primary);
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px 16px calc(28px + env(safe-area-inset-bottom));
+      background-image:
+        radial-gradient(circle at 50% -10%, rgba(98, 184, 68, 0.16), transparent 55%),
+        radial-gradient(circle at 85% 95%, rgba(30, 64, 175, 0.14), transparent 50%);
+    }
+
+    .card {
+      width: 100%;
+      max-width: 420px;
+      background: linear-gradient(180deg, #041022 0%, var(--bg-card) 100%);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow:
+        0 24px 60px rgba(0, 0, 0, 0.65),
+        0 0 0 1px rgba(98, 184, 68, 0.08) inset;
+      animation: fadeUp 0.45s cubic-bezier(0.16, 1, 0.3, 1) both;
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(14px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Brand Header */
+    .brand-header {
+      background-color: var(--bg-deep);
+      padding: 26px 24px 20px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      border-bottom: 1px solid var(--border-subtle);
+      position: relative;
+    }
+
+    .brand-header::after {
+      content: "";
+      position: absolute;
+      bottom: -1px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 96px;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, var(--green), transparent);
+    }
+
+    .brand-logo {
+      width: 100%;
+      max-width: 280px;
+      height: auto;
+      display: block;
+    }
+
+    /* Profile Body */
+    .card-body {
+      padding: 26px 22px 24px;
+    }
+
+    .identity {
+      text-align: center;
+      margin-bottom: 22px;
+    }
+
+    .name {
+      font-size: 1.65rem;
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      line-height: 1.2;
+      color: var(--text-primary);
+    }
+
+    .role-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      margin-top: 10px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(98, 184, 68, 0.12);
+      border: 1px solid rgba(98, 184, 68, 0.28);
+      color: var(--green-bright);
+      font-size: 0.84rem;
+      font-weight: 600;
+      letter-spacing: 0.01em;
+    }
+
+    .role-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--green);
+      box-shadow: 0 0 8px var(--green);
+    }
+
+    /* Primary CTA */
+    .btn-primary {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 15px 20px;
+      border: none;
+      border-radius: var(--radius-md);
+      background: linear-gradient(135deg, var(--green-bright) 0%, var(--green) 100%);
+      color: #031208;
+      font-family: inherit;
+      font-size: 1rem;
+      font-weight: 700;
+      text-decoration: none;
+      cursor: pointer;
+      box-shadow: 0 10px 26px var(--green-glow);
+      transition: transform 0.15s ease, box-shadow 0.2s ease, filter 0.2s ease;
+    }
+
+    .btn-primary:hover {
+      filter: brightness(1.06);
+      box-shadow: 0 12px 30px rgba(98, 184, 68, 0.38);
+    }
+
+    .btn-primary:active {
+      transform: scale(0.985);
+    }
+
+    /* Quick Actions Grid */
+    .quick-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-top: 14px;
+      margin-bottom: 22px;
+    }
+
+    .quick-btn {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 13px 8px;
+      border-radius: var(--radius-sm);
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-primary);
+      text-decoration: none;
+      font-size: 0.78rem;
+      font-weight: 600;
+      transition: background 0.18s ease, border-color 0.18s ease, transform 0.15s ease;
+    }
+
+    .quick-btn svg {
+      width: 20px;
+      height: 20px;
+      color: var(--green-bright);
+    }
+
+    .quick-btn:hover {
+      background: var(--bg-surface-hover);
+      border-color: var(--border-accent);
+    }
+
+    .quick-btn:active {
+      transform: scale(0.97);
+    }
+
+    /* Section Label */
+    .section-label {
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--text-muted);
+      margin-bottom: 10px;
+      padding-left: 4px;
+    }
+
+    /* Link List */
+    .links-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .link-item {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 13px 14px;
+      border-radius: var(--radius-md);
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      text-decoration: none;
+      color: var(--text-primary);
+      transition: background 0.18s ease, border-color 0.18s ease, transform 0.15s ease;
+    }
+
+    .link-item:hover {
+      background: var(--bg-surface-hover);
+      border-color: var(--border-accent);
+      transform: translateY(-1px);
+    }
+
+    .link-item:active {
+      transform: scale(0.99);
+    }
+
+    .link-icon {
+      width: 40px;
+      height: 40px;
+      flex-shrink: 0;
+      border-radius: 11px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: rgba(98, 184, 68, 0.12);
+      color: var(--green-bright);
+    }
+
+    .link-icon.linkedin {
+      background: rgba(10, 102, 194, 0.2);
+      color: #60A5FA;
+    }
+
+    .link-icon.whatsapp {
+      background: rgba(37, 211, 102, 0.15);
+      color: #4ADE80;
+    }
+
+    .link-icon svg {
+      width: 20px;
+      height: 20px;
+    }
+
+    .link-text {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .link-title {
+      font-size: 0.94rem;
+      font-weight: 600;
+      line-height: 1.25;
+      color: var(--text-primary);
+    }
+
+    .link-sub {
+      font-size: 0.78rem;
+      color: var(--text-secondary);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      margin-top: 2px;
+    }
+
+    .chevron {
+      width: 18px;
+      height: 18px;
+      color: var(--text-muted);
+      flex-shrink: 0;
+      transition: transform 0.18s ease, color 0.18s ease;
+    }
+
+    .link-item:hover .chevron {
+      color: var(--green-bright);
+      transform: translateX(2px);
+    }
+
+    /* Footer Utility Row */
+    .footer-actions {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-top: 20px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border-subtle);
+    }
+
+    .btn-secondary {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 11px 12px;
+      border-radius: var(--radius-sm);
+      background: transparent;
+      border: 1px solid var(--border-subtle);
+      color: var(--text-secondary);
+      font-family: inherit;
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+
+    .btn-secondary:hover {
+      color: var(--text-primary);
+      border-color: var(--border-accent);
+      background: var(--bg-surface);
+    }
+
+    .btn-secondary svg {
+      width: 16px;
+      height: 16px;
+    }
+
+    /* QR Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(1, 10, 24, 0.84);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      z-index: 100;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+      animation: fadeIn 0.2s ease;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    .modal {
+      width: 100%;
+      max-width: 360px;
+      background: var(--bg-card);
+      border: 1px solid var(--border-accent);
+      border-radius: var(--radius-lg);
+      padding: 22px;
+      text-align: center;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.75);
+    }
+
+    .modal-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 14px;
+    }
+
+    .modal-title {
+      font-size: 1rem;
+      font-weight: 700;
+    }
+
+    .modal-close {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      border: 1px solid var(--border-subtle);
+      background: var(--bg-surface);
+      color: var(--text-secondary);
+      font-size: 1.1rem;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .modal-close:hover {
+      color: var(--text-primary);
+      border-color: var(--border-accent);
+    }
+
+    .qr-tabs {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6px;
+      padding: 4px;
+      background: var(--bg-deep);
+      border-radius: 12px;
+      margin-bottom: 16px;
+    }
+
+    .qr-tab {
+      padding: 8px;
+      border: none;
+      border-radius: 9px;
+      background: transparent;
+      color: var(--text-secondary);
+      font-family: inherit;
+      font-size: 0.78rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+
+    .qr-tab.active {
+      background: var(--green);
+      color: #031208;
+    }
+
+    .qr-frame {
+      background: #FFFFFF;
+      padding: 14px;
+      border-radius: 16px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 12px;
+    }
+
+    .qr-frame img {
+      width: 220px;
+      height: 220px;
+      display: block;
+      image-rendering: pixelated;
+    }
+
+    .qr-hint {
+      font-size: 0.78rem;
+      color: var(--text-secondary);
+      line-height: 1.4;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%) translateY(20px);
+      background: #0F2942;
+      border: 1px solid var(--border-accent);
+      color: var(--text-primary);
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-size: 0.84rem;
+      font-weight: 600;
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.25s ease;
+      z-index: 200;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <header class="brand-header">
+      <img src="assets/logo-sicorp.png" alt="SICORP - Organizaciones Inteligentes" class="brand-logo" />
+    </header>
+
+    <section class="card-body">
+      <div class="identity">
+        <h1 class="name">Leandro Moisello</h1>
+        <div class="role-badge">
+          <span class="role-dot"></span>
+          <span>Co-Founder &amp; CEO</span>
+        </div>
+      </div>
+
+      <!-- Primary Action: Save Contact (.vcf) -->
+      <a href="leandro-moisello.vcf" download="Leandro-Moisello-SICORP.vcf" id="saveContactBtn" class="btn-primary">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/>
+          <circle cx="9" cy="7" r="4"/>
+          <line x1="19" y1="8" x2="19" y2="14"/>
+          <line x1="22" y1="11" x2="16" y2="11"/>
+        </svg>
+        <span>Guardar Contacto</span>
+      </a>
+
+      <!-- Quick Contact Buttons -->
+      <div class="quick-grid">
+        <a href="https://wa.me/5493364027967" target="_blank" rel="noopener noreferrer" class="quick-btn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+          </svg>
+          <span>WhatsApp</span>
+        </a>
+
+        <a href="tel:+5493364027967" class="quick-btn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+          <span>Llamar</span>
+        </a>
+
+        <a href="mailto:lmoisello@sicorpsrl.com.ar" class="quick-btn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect width="20" height="16" x="2" y="4" rx="2"/>
+            <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+          </svg>
+          <span>Email</span>
+        </a>
+      </div>
+
+      <!-- Featured Links -->
+      <div class="section-label">Enlaces y Contacto</div>
+      <div class="links-list">
+        <a href="https://www.sicorpsrl.com.ar" target="_blank" rel="noopener noreferrer" class="link-item">
+          <div class="link-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10"/>
+              <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/>
+              <path d="M2 12h20"/>
+            </svg>
+          </div>
+          <div class="link-text">
+            <div class="link-title">Sitio Web · SICORP</div>
+            <div class="link-sub">www.sicorpsrl.com.ar</div>
+          </div>
+          <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="m9 18 6-6-6-6"/>
+          </svg>
+        </a>
+
+        <a href="https://www.linkedin.com/in/leandro-moisello-2391b34a" target="_blank" rel="noopener noreferrer" class="link-item">
+          <div class="link-icon linkedin">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+            </svg>
+          </div>
+          <div class="link-text">
+            <div class="link-title">LinkedIn</div>
+            <div class="link-sub">Leandro Moisello</div>
+          </div>
+          <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="m9 18 6-6-6-6"/>
+          </svg>
+        </a>
+
+        <a href="https://wa.me/5493364027967" target="_blank" rel="noopener noreferrer" class="link-item">
+          <div class="link-icon whatsapp">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+            </svg>
+          </div>
+          <div class="link-text">
+            <div class="link-title">WhatsApp</div>
+            <div class="link-sub">+54 9 336 402-7967</div>
+          </div>
+          <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="m9 18 6-6-6-6"/>
+          </svg>
+        </a>
+
+        <a href="mailto:lmoisello@sicorpsrl.com.ar" class="link-item">
+          <div class="link-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect width="20" height="16" x="2" y="4" rx="2"/>
+              <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+            </svg>
+          </div>
+          <div class="link-text">
+            <div class="link-title">Correo Electrónico</div>
+            <div class="link-sub">lmoisello@sicorpsrl.com.ar</div>
+          </div>
+          <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="m9 18 6-6-6-6"/>
+          </svg>
+        </a>
+      </div>
+
+      <!-- Footer Utilities -->
+      <div class="footer-actions">
+        <button type="button" id="openQrBtn" class="btn-secondary">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect width="5" height="5" x="3" y="3" rx="1"/>
+            <rect width="5" height="5" x="16" y="3" rx="1"/>
+            <rect width="5" height="5" x="3" y="16" rx="1"/>
+            <path d="M21 16h-3a2 2 0 0 0-2 2v3"/>
+            <path d="M21 21v.01"/>
+            <path d="M12 7v3a2 2 0 0 1-2 2H7"/>
+            <path d="M3 12h.01"/>
+            <path d="M12 3h.01"/>
+            <path d="M12 16v.01"/>
+            <path d="M16 12h1"/>
+            <path d="M21 12v.01"/>
+            <path d="M12 21v-1"/>
+          </svg>
+          <span>Mostrar QR</span>
+        </button>
+
+        <button type="button" id="shareBtn" class="btn-secondary">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="18" cy="5" r="3"/>
+            <circle cx="6" cy="12" r="3"/>
+            <circle cx="18" cy="19" r="3"/>
+            <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/>
+            <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/>
+          </svg>
+          <span>Compartir</span>
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <!-- QR Modal -->
+  <div id="qrModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="qrModalTitle">
+    <div class="modal">
+      <div class="modal-header">
+        <span id="qrModalTitle" class="modal-title">Escanea mi tarjeta</span>
+        <button type="button" id="closeQrBtn" class="modal-close" aria-label="Cerrar">&times;</button>
+      </div>
+
+      <div class="qr-tabs">
+        <button type="button" class="qr-tab active" data-mode="web">QR Tarjeta Web</button>
+        <button type="button" class="qr-tab" data-mode="offline">QR Contacto (Offline)</button>
+      </div>
+
+      <div class="qr-frame">
+        <img id="qrImage" src="qr/qr-web.png" alt="Código QR de Leandro Moisello" />
+      </div>
+
+      <p id="qrHint" class="qr-hint">
+        Escaneá para abrir esta tarjeta digital en sicorpsrl.com.ar/leandro con todos los enlaces de SICORP y LinkedIn.
+      </p>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    const VCARD_TEXT = [
+      'BEGIN:VCARD',
+      'VERSION:3.0',
+      'N:Moisello;Leandro;;;',
+      'FN:Leandro Moisello',
+      'ORG:SICORP;',
+      'TITLE:Co-Founder & CEO',
+      'TEL;TYPE=CELL,VOICE:+5493364027967',
+      'EMAIL;TYPE=WORK,INTERNET:lmoisello@sicorpsrl.com.ar',
+      'URL;TYPE=WORK:https://www.sicorpsrl.com.ar',
+      'item1.URL:https://www.linkedin.com/in/leandro-moisello-2391b34a',
+      'item1.X-ABLabel:LinkedIn',
+      'NOTE:SICORP - Organizaciones Inteligentes',
+      'END:VCARD'
+    ].join('\r\n');
+
+    const toastEl = document.getElementById('toast');
+    let toastTimer;
+    function showToast(msg) {
+      toastEl.textContent = msg;
+      toastEl.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toastEl.classList.remove('show'), 2400);
+    }
+
+    // Fallback vCard download if opened locally via file://
+    document.getElementById('saveContactBtn').addEventListener('click', (e) => {
+      if (window.location.protocol === 'file:') {
+        e.preventDefault();
+        const blob = new Blob([VCARD_TEXT], { type: 'text/vcard;charset=utf-8' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = 'Leandro-Moisello-SICORP.vcf';
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        setTimeout(() => URL.revokeObjectURL(url), 1000);
+        showToast('Contacto descargado (.vcf)');
+      }
+    });
+
+    // Share button
+    document.getElementById('shareBtn').addEventListener('click', async () => {
+      const shareUrl = 'https://sicorpsrl.com.ar/leandro';
+      const shareData = {
+        title: 'Leandro Moisello · SICORP',
+        text: 'Tarjeta digital de Leandro Moisello (Co-Founder & CEO · SICORP)',
+        url: shareUrl
+      };
+      if (navigator.share) {
+        try {
+          await navigator.share(shareData);
+          return;
+        } catch (_) {}
+      }
+      try {
+        await navigator.clipboard.writeText(shareUrl);
+        showToast('Enlace copiado al portapapeles');
+      } catch (_) {
+        showToast('Enlace: ' + shareUrl);
+      }
+    });
+
+    // QR Modal
+    const qrModal = document.getElementById('qrModal');
+    const qrImage = document.getElementById('qrImage');
+    const qrHint = document.getElementById('qrHint');
+    const qrTabs = document.querySelectorAll('.qr-tab');
+
+    function setQrMode(mode) {
+      qrTabs.forEach(t => t.classList.toggle('active', t.dataset.mode === mode));
+      if (mode === 'offline') {
+        qrImage.src = 'qr/qr-offline-vcard.png';
+        qrHint.textContent = 'Funciona sin internet: abre la agenda del teléfono con tu contacto, web de SICORP y LinkedIn listos para guardar.';
+      } else {
+        qrImage.src = 'qr/qr-web.png';
+        qrHint.textContent = 'Escaneá para abrir esta tarjeta digital en sicorpsrl.com.ar/leandro con todos los enlaces de SICORP y LinkedIn.';
+      }
+    }
+
+    qrTabs.forEach(tab => tab.addEventListener('click', () => setQrMode(tab.dataset.mode)));
+
+    document.getElementById('openQrBtn').addEventListener('click', () => {
+      setQrMode('web');
+      qrModal.classList.add('open');
+    });
+
+    document.getElementById('closeQrBtn').addEventListener('click', () => qrModal.classList.remove('open'));
+    qrModal.addEventListener('click', (e) => {
+      if (e.target === qrModal) qrModal.classList.remove('open');
+    });
+  </script>
+</body>
+</html>

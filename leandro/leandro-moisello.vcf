@@ -1,0 +1,13 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Moisello;Leandro;;;
+FN:Leandro Moisello
+ORG:SICORP;
+TITLE:Co-Founder & CEO
+TEL;TYPE=CELL,VOICE:+5493364027967
+EMAIL;TYPE=WORK,INTERNET:lmoisello@sicorpsrl.com.ar
+URL;TYPE=WORK:https://www.sicorpsrl.com.ar
+item1.URL:https://www.linkedin.com/in/leandro-moisello-2391b34a
+item1.X-ABLabel:LinkedIn
+NOTE:SICORP - Organizaciones Inteligentes
+END:VCARD
