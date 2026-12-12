@@ -1,11 +1,19 @@
-# SICORP Server Configuration & Redirects
+# SICORP Server Configuration & Redirects (Ferozo / Apache + Canonical HTTPS)
 <IfModule mod_rewrite.c>
     RewriteEngine On
     RewriteBase /
 
-    # 301 Redirect www to canonical non-www HTTPS
+    # 301 Redirect www to canonical non-www HTTPS (single hop, preserving SSL ACME challenge)
+    RewriteCond %{REQUEST_URI} !^/\.well-known/acme-challenge/
     RewriteCond %{HTTP_HOST} ^www\.sicorpsrl\.com\.ar$ [NC]
-    RewriteRule ^(.*)$ https://sicorpsrl.com.ar/$1 [R=301,L]
+    RewriteRule ^(.*)$ https://sicorpsrl.com.ar/$1 [R=301,L,QSA]
+
+    # Force HTTPS on canonical domain (Ferozo / Cloudflare / Let's Encrypt compatible)
+    RewriteCond %{HTTPS} off
+    RewriteCond %{HTTP:CDN-LOOP} !cloudflare
+    RewriteCond %{REQUEST_URI} !^/\.well-known/acme-challenge/
+    RewriteCond %{HTTP_HOST} ^sicorpsrl\.com\.ar$ [NC]
+    RewriteRule (.*) https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L,QSA]
 
     # 301 Redirect orphan about.html to nosotros.html
     RewriteRule ^about\.html$ /nosotros.html [R=301,L]
