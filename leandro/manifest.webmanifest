@@ -1,0 +1,26 @@
+{
+  "name": "Leandro Moisello · SICORP",
+  "short_name": "Leandro · SICORP",
+  "description": "Tarjeta digital de Leandro Moisello, Co-Founder & CEO en SICORP — Organizaciones Inteligentes.",
+  "start_url": "/leandro/",
+  "scope": "/leandro/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#010A18",
+  "theme_color": "#010A18",
+  "lang": "es-AR",
+  "icons": [
+    {
+      "src": "/leandro/assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/leandro/assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
